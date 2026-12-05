@@ -1,0 +1,4 @@
+<?= $this->extend('layout/main') ?>
+<?= $this->section('content') ?>
+<section class="section-pad"><div class="container"><div class="d-flex justify-content-between align-items-center mb-4"><div><p class="eyebrow mb-1">Pengelolaan Acara</p><h2>Acara Saya</h2></div><a class="btn btn-pink" href="<?= site_url('/organizer/events/create') ?>"><i class="bi bi-plus-lg me-1"></i>Tambah Acara</a></div><div class="detail-card"><div class="table-responsive"><table class="table align-middle"><thead><tr><th>Acara</th><th>Tanggal</th><th>Lokasi</th><th>Status</th></tr></thead><tbody><?php foreach($events as $e): ?><tr><td><strong><?= esc($e['title']) ?></strong></td><td><?= date('d M Y, H:i',strtotime($e['starts_at'])) ?></td><td><?= esc($e['venue']) ?></td><td><span class="status <?= strtolower(str_replace(' ','-',$e['status'])) ?>"><?= esc($e['status']) ?></span></td></tr><?php endforeach ?></tbody></table></div></div></div></section>
+<?= $this->endSection() ?>

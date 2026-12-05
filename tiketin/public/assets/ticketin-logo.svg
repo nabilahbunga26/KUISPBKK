@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110">
+  <rect x="4" y="10" width="90" height="90" rx="22" fill="#f36ba6"/>
+  <path d="M25 39h48v12H25zm0 20h48v12H25zm12-32h24v56H37z" fill="#fff"/>
+  <text x="112" y="76" font-family="Arial, sans-serif" font-size="56" font-weight="800" fill="#302a35">TIKETIN</text>
+</svg>
